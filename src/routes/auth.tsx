@@ -42,7 +42,7 @@ const signupSchema = z.object({
     .min(8, "Password must contain at least 8 characters"),
 });
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://volunteer-connect-api-ek72.onrender.com/api";
 
 type AuthResponse = {
   message?: string;

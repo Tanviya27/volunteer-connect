@@ -53,7 +53,7 @@ export interface AppState {
 }
 
 const KEY = "vc-state-v1";
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://volunteer-connect-api-ek72.onrender.com/api";
 
 export const initialState = (): AppState => ({
   user: {
